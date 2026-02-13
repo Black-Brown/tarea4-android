@@ -4,9 +4,7 @@ plugins {
 
 android {
     namespace = "com.example.tarea4"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.tarea4"

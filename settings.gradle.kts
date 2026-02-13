@@ -21,4 +21,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "Tarea4"
 include(":app")
- 
